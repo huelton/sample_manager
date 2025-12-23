@@ -247,7 +247,6 @@ To develop new features:
 ## Project History
 
 - **CHANGELOG.md** - Complete history of all changes and development activities
-- **COMMIT_GUIDE.md** - Step-by-step guide for committing changes to version control
 
 These documents provide detailed information about:
 - All commits and their purposes
