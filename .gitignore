@@ -1,0 +1,29 @@
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+target/
+*.launch
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Build artifacts
+*.jar
+*.war
+*.ear
+

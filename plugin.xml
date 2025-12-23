@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         id="application"
+         point="org.eclipse.core.runtime.applications">
+      <application>
+         <run
+               class="com.sample.rcp.Application">
+         </run>
+      </application>
+   </extension>
+   <extension
+         point="org.eclipse.ui.perspectives">
+      <perspective
+            name="Sample Manager Perspective"
+            class="com.sample.rcp.perspective.SamplePerspective"
+            id="com.sample.rcp.perspective">
+      </perspective>
+   </extension>
+   <extension
+         point="org.eclipse.ui.views">
+      <view
+            name="Amostras"
+            icon="icons/sample.png"
+            category="com.sample.rcp"
+            class="com.sample.rcp.views.SampleView"
+            id="com.sample.rcp.views.SampleView">
+      </view>
+   </extension>
+   <extension
+         point="org.eclipse.ui.actionSets">
+      <actionSet
+            label="Sample Manager Actions"
+            visible="true"
+            id="com.sample.rcp.actionSet">
+         <menu
+               label="Amostras"
+               id="com.sample.rcp.menu">
+            <separator
+                  name="additions">
+            </separator>
+         </menu>
+         <action
+               label="Adicionar Amostra"
+               class="com.sample.rcp.actions.AddSampleAction"
+               menubarPath="com.sample.rcp.menu/additions"
+               toolbarPath="additions"
+               icon="icons/add.png"
+               id="com.sample.rcp.actions.AddSampleAction">
+         </action>
+         <action
+               label="Editar Amostra"
+               class="com.sample.rcp.actions.EditSampleAction"
+               menubarPath="com.sample.rcp.menu/additions"
+               toolbarPath="additions"
+               icon="icons/edit.png"
+               id="com.sample.rcp.actions.EditSampleAction">
+         </action>
+         <action
+               label="Excluir Amostra"
+               class="com.sample.rcp.actions.DeleteSampleAction"
+               menubarPath="com.sample.rcp.menu/additions"
+               toolbarPath="additions"
+               icon="icons/delete.png"
+               id="com.sample.rcp.actions.DeleteSampleAction">
+         </action>
+      </actionSet>
+   </extension>
+   <extension
+         point="org.eclipse.ui.commands">
+      <command
+            name="Add Sample"
+            id="com.sample.rcp.commands.add">
+      </command>
+      <command
+            name="Edit Sample"
+            id="com.sample.rcp.commands.edit">
+      </command>
+      <command
+            name="Delete Sample"
+            id="com.sample.rcp.commands.delete">
+      </command>
+   </extension>
+</plugin>
+
