@@ -17,9 +17,9 @@ import com.sample.rcp.views.SampleView;
 public class EditSampleAction extends Action {
     
     public EditSampleAction() {
-        super("Editar Amostra");
+        super("Edit Sample");
         setId("com.sample.rcp.actions.EditSampleAction");
-        setToolTipText("Modificar o registro selecionado");
+        setToolTipText("Modify the selected record");
     }
     
     @Override
@@ -36,8 +36,8 @@ public class EditSampleAction extends Action {
         
         Sample selected = view.getSelectedSample();
         if (selected == null) {
-            MessageDialog.openInformation(window.getShell(), "Nenhuma Seleção", 
-                "Selecione uma amostra para editar.");
+            MessageDialog.openInformation(window.getShell(), "No Selection", 
+                "Select a sample to edit.");
             return;
         }
         

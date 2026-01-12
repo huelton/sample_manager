@@ -36,7 +36,7 @@ public class SampleDialog extends Dialog {
     @Override
     protected void configureShell(Shell newShell) {
         super.configureShell(newShell);
-        String title = editing ? "Editar Amostra" : "Nova Amostra";
+        String title = editing ? "Edit Sample" : "New Sample";
         newShell.setText(title);
     }
     
@@ -57,7 +57,7 @@ public class SampleDialog extends Dialog {
     
     private void createNameField(Composite container) {
         Label nameLabel = new Label(container, SWT.NONE);
-        nameLabel.setText("Nome da Amostra:");
+        nameLabel.setText("Sample Name:");
         
         nameText = new Text(container, SWT.BORDER);
         GridData nameData = new GridData(GridData.FILL_HORIZONTAL);
@@ -85,7 +85,7 @@ public class SampleDialog extends Dialog {
     
     private void createDescriptionField(Composite container) {
         Label descLabel = new Label(container, SWT.NONE);
-        descLabel.setText("Descrição:");
+        descLabel.setText("Description:");
         
         int descStyle = SWT.BORDER | SWT.MULTI | SWT.WRAP | SWT.V_SCROLL;
         descriptionText = new Text(container, descStyle);
@@ -101,7 +101,7 @@ public class SampleDialog extends Dialog {
     @Override
     protected void createButtonsForButtonBar(Composite parent) {
         createButton(parent, IDialogConstants.OK_ID, "OK", true);
-        createButton(parent, IDialogConstants.CANCEL_ID, "Cancelar", false);
+        createButton(parent, IDialogConstants.CANCEL_ID, "Cancel", false);
     }
     
     @Override
@@ -111,8 +111,8 @@ public class SampleDialog extends Dialog {
         String description = descriptionText.getText().trim();
         
         if (name.length() == 0) {
-            MessageDialog.openError(getShell(), "Erro de Validação", 
-                "O nome da amostra não pode estar vazio.");
+            MessageDialog.openError(getShell(), "Validation Error", 
+                "The sample name cannot be empty.");
             return;
         }
         
@@ -120,8 +120,8 @@ public class SampleDialog extends Dialog {
         try {
             date = LocalDate.parse(dateStr);
         } catch (DateTimeParseException ex) {
-            MessageDialog.openError(getShell(), "Erro de Validação", 
-                "Formato de data inválido. Use o formato yyyy-MM-dd.");
+            MessageDialog.openError(getShell(), "Validation Error", 
+                "Invalid date format. Use the format yyyy-MM-dd.");
             return;
         }
         

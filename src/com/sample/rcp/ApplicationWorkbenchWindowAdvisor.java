@@ -22,7 +22,7 @@ public class ApplicationWorkbenchWindowAdvisor extends WorkbenchWindowAdvisor {
         configurer.setShowCoolBar(true);
         configurer.setShowStatusLine(true);
         configurer.setShowMenuBar(true);
-        configurer.setTitle("Gerenciador de Amostras");
+        configurer.setTitle("Sample Manager");
     }
 }
 

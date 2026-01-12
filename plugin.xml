@@ -21,7 +21,7 @@
    <extension
          point="org.eclipse.ui.views">
       <view
-            name="Amostras"
+            name="Samples"
             icon="icons/sample.png"
             category="com.sample.rcp"
             class="com.sample.rcp.views.SampleView"
@@ -35,14 +35,14 @@
             visible="true"
             id="com.sample.rcp.actionSet">
          <menu
-               label="Amostras"
+               label="Samples"
                id="com.sample.rcp.menu">
             <separator
                   name="additions">
             </separator>
          </menu>
          <action
-               label="Adicionar Amostra"
+               label="Add Sample"
                class="com.sample.rcp.actions.AddSampleAction"
                menubarPath="com.sample.rcp.menu/additions"
                toolbarPath="additions"
@@ -50,7 +50,7 @@
                id="com.sample.rcp.actions.AddSampleAction">
          </action>
          <action
-               label="Editar Amostra"
+               label="Edit Sample"
                class="com.sample.rcp.actions.EditSampleAction"
                menubarPath="com.sample.rcp.menu/additions"
                toolbarPath="additions"
@@ -58,7 +58,7 @@
                id="com.sample.rcp.actions.EditSampleAction">
          </action>
          <action
-               label="Excluir Amostra"
+               label="Delete Sample"
                class="com.sample.rcp.actions.DeleteSampleAction"
                menubarPath="com.sample.rcp.menu/additions"
                toolbarPath="additions"

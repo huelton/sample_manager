@@ -55,7 +55,7 @@ public class SampleView extends ViewPart {
         // Name column
         TableViewerColumn nameColumn = new TableViewerColumn(table, SWT.NONE);
         nameColumn.getColumn().setWidth(200);
-        nameColumn.getColumn().setText("Nome da Amostra");
+        nameColumn.getColumn().setText("Sample Name");
         nameColumn.setLabelProvider(new ColumnLabelProvider() {
             @Override
             public String getText(Object element) {
@@ -67,7 +67,7 @@ public class SampleView extends ViewPart {
         // Date column
         TableViewerColumn dateColumn = new TableViewerColumn(table, SWT.NONE);
         dateColumn.getColumn().setWidth(150);
-        dateColumn.getColumn().setText("Data");
+        dateColumn.getColumn().setText("Date");
         dateColumn.setLabelProvider(new ColumnLabelProvider() {
             @Override
             public String getText(Object element) {
@@ -82,7 +82,7 @@ public class SampleView extends ViewPart {
         // Description column
         TableViewerColumn descColumn = new TableViewerColumn(table, SWT.NONE);
         descColumn.getColumn().setWidth(300);
-        descColumn.getColumn().setText("Descrição");
+        descColumn.getColumn().setText("Description");
         descColumn.setLabelProvider(new ColumnLabelProvider() {
             @Override
             public String getText(Object element) {

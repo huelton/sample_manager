@@ -15,9 +15,9 @@ import com.sample.rcp.views.SampleView;
 public class DeleteSampleAction extends Action {
     
     public DeleteSampleAction() {
-        super("Excluir Amostra");
+        super("Delete Sample");
         setId("com.sample.rcp.actions.DeleteSampleAction");
-        setToolTipText("Remover o registro selecionado");
+        setToolTipText("Remove the selected record");
     }
     
     @Override
@@ -34,15 +34,15 @@ public class DeleteSampleAction extends Action {
         
         Sample selected = view.getSelectedSample();
         if (selected == null) {
-            MessageDialog.openInformation(window.getShell(), "Nenhuma Seleção", 
-                "Selecione uma amostra para excluir.");
+            MessageDialog.openInformation(window.getShell(), "No Selection", 
+                "Select a sample to delete.");
             return;
         }
         
         String name = selected.getName();
-        String message = "Deseja realmente excluir a amostra '" + name + "'?";
+        String message = "Do you really want to delete the sample '" + name + "'?";
         boolean confirm = MessageDialog.openQuestion(window.getShell(), 
-            "Confirmar Exclusão", message);
+            "Confirm Deletion", message);
         
         if (confirm) {
             SampleService.getInstance().deleteSample(selected.getId());

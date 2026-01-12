@@ -16,9 +16,9 @@ import com.sample.rcp.views.SampleView;
 public class AddSampleAction extends Action {
     
     public AddSampleAction() {
-        super("Adicionar Amostra");
+        super("Add Sample");
         setId("com.sample.rcp.actions.AddSampleAction");
-        setToolTipText("Criar um novo registro de amostra");
+        setToolTipText("Create a new sample record");
     }
     
     @Override
